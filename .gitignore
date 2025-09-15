@@ -1,0 +1,9 @@
+/target
+
+**/logs
+
+.vscode
+
+**/.gpg
+
+env.sh
